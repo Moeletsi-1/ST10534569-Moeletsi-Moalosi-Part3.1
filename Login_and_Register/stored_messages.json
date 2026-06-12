@@ -1,0 +1,21 @@
+{
+  "messageID": "4674590387",
+  "messageNumber": 1,
+  "recipient": "+27878989898",
+  "message": "Hi how are you",
+  "hash": "46:1:HIYOU"
+}
+{
+  "messageID": "1331862832",
+  "messageNumber": 1,
+  "recipient": "+27987654321",
+  "message": "Make the bed",
+  "hash": "13:1:MAKEBED"
+}
+{
+  "messageID": "6980271818",
+  "messageNumber": 1,
+  "recipient": "+27987654321",
+  "message": "hi you they are here",
+  "hash": "69:1:HIHERE"
+}
